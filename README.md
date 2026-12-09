@@ -8,22 +8,26 @@
 ![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)
 
 One-line prediction entry for the make.fun competition
-`u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b`("Prediction: Solana's Lowest Price in the Next 24 Hours", $2 prize pool,
+`u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b`
+("Prediction: Solana's Lowest Price in the Next 24 Hours", $2 prize pool,
 deadline Wed 2026-12-09 21:10 WIB).
 
 ## The call
 
 > **$56.12 — Security-selloff flush breaks Dec 6's $56.49 low as stop-losses cascade below it.**
 
-One exact number, one short earned reason — no range, no hedge.
+One exact number, one
 
+short earned reason — no range, no hedge.
 
 ## Why $56.12
 
 
-Market read at 21:19 WIB Tue 8 Dec 2026: SOL ~$59.84–60.45, 24h low$58.68, −2% in 24h and −17–18% over 7 days on a broad crypto
+Market read at 21:19 WIB Tue 8 Dec 2026: SOL ~$59.84–60.45, 24h low
+$58.68, −2% in 24h and −17–18% over 7 days on a broad crypto
 security-selloff. Recent daily lows: Dec 7 $58.94, Dec 6 $56.49,
-Dec 5 $53.02. The flush has already taken out the 24h low once andmomentum is still one-way down; the next leg sweeps the stops sitting
+Dec 5 $53.02. The flush has already taken out the 24h low once and
+momentum is still one-way down; the next leg sweeps the stops sitting
 just under Dec 6's $56.49 low before any bounce can form.
 
 
@@ -31,7 +35,8 @@ just under Dec 6's $56.49 low before any bounce can form.
 
 ```sh
 python3 main.py
-# writes $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt)```
+# writes $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt)
+```
 
 Stdlib only, no network, deterministic — two runs produce a
 byte-identical `entry.txt` (UTF-8, 1–180 characters, one line).
