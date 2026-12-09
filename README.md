@@ -46,4 +46,3 @@ byte-identical `entry.txt` (UTF-8, 1–180 characters, one line).
 
 - Competition kit: `u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b`
 - License: MIT
-
