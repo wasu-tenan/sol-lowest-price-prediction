@@ -16,12 +16,9 @@ deadline Wed 2026-12-09 21:10 WIB).
 
 > **$56.12 — Security-selloff flush breaks Dec 6's $56.49 low as stop-losses cascade below it.**
 
-One exact number, one
-
-short earned reason — no range, no hedge.
+One exact number, one short earned reason — no range, no hedge.
 
 ## Why $56.12
-
 
 Market read at 21:19 WIB Tue 8 Dec 2026: SOL ~$59.84–60.45, 24h low
 $58.68, −2% in 24h and −17–18% over 7 days on a broad crypto
